@@ -1,1 +1,25 @@
 ma_quy_tac,cde,chieu,nguong,hanh_dong,muc_do,owner,sla_khoanh_vung_gio,bao_cho
+DQ-R01,chuyen_di.gia_cuoc_vnd,Đầy đủ,0 dòng thiếu mỗi ngày,cach_ly,1,Trưởng khối Tài chính,24,Chuyên viên dữ liệu Tài chính & Trưởng khối Tài chính
+DQ-R02,chuyen_di.gia_cuoc_vnd,Hợp lệ,0 dòng giá âm mỗi ngày,chan,1,Trưởng khối Tài chính,24,Chuyên viên dữ liệu Tài chính & Trưởng khối Tài chính
+DQ-R03,chuyen_di.trang_thai,Hợp lệ,0 dòng vi phạm mỗi ngày,chan,1,Trưởng khối Vận hành,24,Chuyên viên dữ liệu Vận hành & Trưởng khối Vận hành
+DQ-R04,chuyen_di.trang_thai,Nhất quán,0 dòng vi phạm mỗi ngày,canh_bao,2,Trưởng khối Vận hành,72,Chuyên viên dữ liệu Vận hành & Data Science
+DQ-R05,chuyen_di.tai_xe_id,Đầy đủ,0 dòng thiếu mỗi ngày,cach_ly,1,Trưởng nhóm Quản lý tài xế,24,Chuyên viên dữ liệu Vận hành & Trưởng nhóm Quản lý tài xế
+DQ-R06,chuyen_di.tai_xe_id,Hợp lệ,0 dòng sai định dạng mỗi ngày,canh_bao,1,Trưởng nhóm Quản lý tài xế,24,Chuyên viên dữ liệu Vận hành & Trưởng nhóm Quản lý tài xế
+DQ-R07,chuyen_di.kenh,Hợp lệ,0 dòng ngoài danh mục mỗi ngày,chan,2,Trưởng khối Marketing,72,Chuyên viên phân tích Marketing & Trưởng khối Marketing
+DQ-R08,thanh_toan.don_vi,Hợp lệ,0 dòng khác VND mỗi ngày,chan,1,Trưởng khối Tài chính,24,Chuyên viên dữ liệu Tài chính & Trưởng khối Tài chính
+DQ-R09,thanh_toan.so_tien,Nhất quán,0 dòng lệch > 1000 VND mỗi ngày,canh_bao,1,Trưởng khối Tài chính,24,Chuyên viên dữ liệu Tài chính & Trưởng khối Tài chính
+DQ-R10,chuyen_di.gia_cuoc_vnd,Chính xác,0 dòng 0 < giá < 5000 mỗi ngày,canh_bao,1,Trưởng khối Tài chính,24,Chuyên viên dữ liệu Tài chính & Quản lý đối tác
+DQ-R11,chuyen_di.ghi_nhan_luc,Kịp thời,<= 2 dòng trễ > 2 giờ mỗi ngày,canh_bao,2,Trưởng khối Vận hành,72,Chuyên viên dữ liệu Vận hành & Data Engineering
+DQ-R12,chuyen_di.chuyen_id,Duy nhất,0 dòng trùng mã chuyến mỗi ngày,cach_ly,1,Trưởng khối Vận hành,24,Chuyên viên dữ liệu Vận hành & Trưởng khối Tài chính
+DQ-R01,chuyen_di.gia_cuoc_vnd,Đầy đủ,0 dòng thiếu mỗi ngày,cách ly,1,Trưởng khối Tài chính,24,Chuyên viên dữ liệu Tài chính & Trưởng khối Tài chính
+DQ-R02,chuyen_di.gia_cuoc_vnd,Hợp lệ,0 dòng giá âm mỗi ngày,chặn,1,Trưởng khối Tài chính,24,Chuyên viên dữ liệu Tài chính & Trưởng khối Tài chính
+DQ-R03,chuyen_di.trang_thai,Hợp lệ,0 dòng vi phạm mỗi ngày,chặn,1,Trưởng khối Vận hành,24,Chuyên viên dữ liệu Vận hành & Trưởng khối Vận hành
+DQ-R04,chuyen_di.trang_thai,Nhất quán,0 dòng vi phạm mỗi ngày,cảnh báo,2,Trưởng khối Vận hành,72,Chuyên viên dữ liệu Vận hành & Data Science
+DQ-R05,chuyen_di.tai_xe_id,Đầy đủ,0 dòng thiếu mỗi ngày,cách ly,1,Trưởng nhóm Quản lý tài xế,24,Chuyên viên dữ liệu Vận hành & Trưởng nhóm Quản lý tài xế
+DQ-R06,chuyen_di.tai_xe_id,Hợp lệ,0 dòng sai định dạng mỗi ngày,cảnh báo,1,Trưởng nhóm Quản lý tài xế,24,Chuyên viên dữ liệu Vận hành & Trưởng nhóm Quản lý tài xế
+DQ-R07,chuyen_di.kenh,Hợp lệ,0 dòng ngoài danh mục mỗi ngày,chặn,2,Trưởng khối Marketing,72,Chuyên viên phân tích Marketing & Trưởng khối Marketing
+DQ-R08,thanh_toan.don_vi,Hợp lệ,0 dòng khác VND mỗi ngày,chặn,1,Trưởng khối Tài chính,24,Chuyên viên dữ liệu Tài chính & Trưởng khối Tài chính
+DQ-R09,thanh_toan.so_tien,Nhất quán,0 dòng lệch > 1000 VND mỗi ngày,cảnh báo,1,Trưởng khối Tài chính,24,Chuyên viên dữ liệu Tài chính & Trưởng khối Tài chính
+DQ-R10,chuyen_di.gia_cuoc_vnd,Chính xác,0 dòng 0 < giá < 5000 mỗi ngày,cảnh báo,1,Trưởng khối Tài chính,24,Chuyên viên dữ liệu Tài chính & Quản lý đối tác
+DQ-R11,chuyen_di.ghi_nhan_luc,Kịp thời,<= 2 dòng trễ > 2 giờ mỗi ngày,cảnh báo,2,Trưởng khối Vận hành,72,Chuyên viên dữ liệu Vận hành & Data Engineering
+DQ-R12,chuyen_di.chuyen_id,Duy nhất,0 dòng trùng mã chuyến mỗi ngày,cách ly,1,Trưởng khối Vận hành,24,Chuyên viên dữ liệu Vận hành & Trưởng khối Tài chính

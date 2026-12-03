@@ -10,7 +10,7 @@
 
 | STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Phần việc trước Ngày 5 |
 |---:|---|---|---|---|
-| 1 | kite1143 | | | quy tắc SQL, SLA, lineage cột, hợp đồng và charter |
+| 1 | kite1143 | Nguyễn Tuấn Kiệt | 2A202603417 | quy tắc SQL, SLA, lineage cột, hợp đồng và charter |
 | 2 | | | | |
 
 ## Vai trong ba chu trình và Lab 4

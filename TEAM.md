@@ -10,7 +10,7 @@
 
 | STT | Tên GitHub | Họ và tên (bản riêng) | MSSV (bản riêng) | Phần việc trước Ngày 5 |
 |---:|---|---|---|---|
-| 1 | kite1143 | | | (chọn: quy tắc SQL / SLA / lineage cột / hợp đồng và charter) |
+| 1 | kite1143 | | | quy tắc SQL, SLA, lineage cột, hợp đồng và charter |
 | 2 | | | | |
 
 ## Vai trong ba chu trình và Lab 4
@@ -28,9 +28,9 @@ Vai đổi sau mỗi chu trình: **Người gõ** (gõ SKILL.md và nạp bản 
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được. Bài viết cá nhân nộp riêng trên LMS.
 
-### @ten-github
+### @kite1143
 
-- **Phần tôi đã đóng góp**
-- **Điều tôi học được**
+- **Phần tôi đã đóng góp:** Hoàn thiện 3 skill (`caseco-dq-profile`, `caseco-dq-rule`, `caseco-dq-incident`), săn lỗi 10 dòng và chấm chéo với nhóm PhiHoangNam, chạy Lab 4 (chặng 1–4) trên dữ liệu tuần 48, ghi nhật ký sự cố `DQ-1` và nháp 6 quy tắc CDE trong `quy-tac-cde.md`.
+- **Điều tôi học được:** Chất lượng dữ liệu là phù hợp mục đích chứ không phải 100% máy móc (tránh báo động giả như `FREE100`); mỗi quy tắc đo được phải gắn con số ngưỡng và owner nghiệp vụ rõ ràng (custodian như Data Engineering không quyết ngưỡng).
 
 Fork của bài lab hiển thị công khai. Dùng tên GitHub và để trống hai cột họ tên, MSSV trong bản đẩy lên fork. Nếu lớp cần các thông tin này, điền vào bản riêng và gửi qua kênh do giảng viên chỉ định.
